@@ -1,0 +1,15 @@
+{
+  "name": "midn8-logo",
+  "version": "1.0.0",
+  "description": "A creative logo design for MIDN'8 fast food brand featuring an innovative \"8\" shape formed by two stacked burgers.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

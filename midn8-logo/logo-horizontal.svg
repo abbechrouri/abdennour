@@ -1,0 +1,91 @@
+<svg width="700" height="350" viewBox="0 0 700 350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bunH" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4A460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D2691E;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="pattyH" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+
+    <filter id="shdH">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.25"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- TOP BURGER -->
+  <g transform="translate(50, 0)" filter="url(#shdH)">
+    <ellipse cx="100" cy="80" rx="65" ry="26" fill="url(#bunH)" stroke="#C8814F" stroke-width="2"/>
+    <ellipse cx="87" cy="76" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="100" cy="74" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="113" cy="77" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="78" cy="82" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="122" cy="83" rx="2.5" ry="3" fill="#F5DEB3"/>
+
+    <path d="M 35,98 Q 40,91 50,96 T 70,98 T 90,96 T 110,98 T 130,96 T 150,98 T 165,96 L 162,103 Q 157,99 147,102 T 127,105 T 107,102 T 87,105 T 67,102 T 47,105 T 40,103 Z"
+          fill="#7CB342" opacity="0.9"/>
+
+    <path d="M 40,105 L 160,105 L 158,113 L 42,113 Z" fill="#FFD700"/>
+
+    <ellipse cx="100" cy="120" rx="68" ry="13" fill="url(#pattyH)" stroke="#5C3317" stroke-width="2"/>
+    <path d="M 55,116 Q 60,120 65,116" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 85,118 Q 90,122 95,118" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 115,118 Q 120,122 125,118" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 145,116 Q 150,120 155,116" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+
+    <ellipse cx="100" cy="132" rx="63" ry="9" fill="#E53935" opacity="0.8"/>
+    <ellipse cx="100" cy="143" rx="61" ry="18" fill="url(#bunH)" stroke="#C8814F" stroke-width="2"/>
+  </g>
+
+  <!-- MIDDLE CONNECTION -->
+  <rect x="115" y="148" width="45" height="32" fill="#D2691E" opacity="0.6" rx="8"/>
+
+  <!-- BOTTOM BURGER -->
+  <g transform="translate(50, 0)" filter="url(#shdH)">
+    <ellipse cx="100" cy="188" rx="61" ry="18" fill="url(#bunH)" stroke="#C8814F" stroke-width="2"/>
+
+    <path d="M 39,200 Q 44,193 54,198 T 74,200 T 94,198 T 114,200 T 134,198 T 154,200 T 161,198 L 158,205 Q 153,201 143,204 T 123,207 T 103,204 T 83,207 T 63,204 T 44,205 Z"
+          fill="#7CB342" opacity="0.9"/>
+
+    <path d="M 44,207 L 156,207 L 154,215 L 46,215 Z" fill="#FFD700"/>
+
+    <ellipse cx="100" cy="223" rx="68" ry="13" fill="url(#pattyH)" stroke="#5C3317" stroke-width="2"/>
+    <path d="M 60,219 Q 65,223 70,219" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 90,221 Q 95,225 100,221" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 120,221 Q 125,225 130,221" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 150,219 Q 155,223 160,219" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+
+    <ellipse cx="100" cy="235" rx="63" ry="9" fill="#E53935" opacity="0.8"/>
+    <ellipse cx="88" cy="243" rx="11" ry="6" fill="#8BC34A" opacity="0.9"/>
+    <ellipse cx="112" cy="243" rx="11" ry="6" fill="#8BC34A" opacity="0.9"/>
+
+    <ellipse cx="100" cy="256" rx="65" ry="26" fill="url(#bunH)" stroke="#C8814F" stroke-width="2"/>
+  </g>
+
+  <!-- Brand Name - Horizontal Layout -->
+  <g transform="translate(280, 0)">
+    <text x="200" y="150" font-family="Arial, sans-serif" font-size="90" font-weight="bold"
+          fill="#2C1810" text-anchor="middle" letter-spacing="3">
+      MIDN'8
+    </text>
+    <text x="200" y="150" font-family="Arial, sans-serif" font-size="90" font-weight="bold"
+          fill="#F4A460" text-anchor="middle" letter-spacing="3" opacity="0.85">
+      MIDN'8
+    </text>
+
+    <text x="200" y="195" font-family="Arial, sans-serif" font-size="28"
+          fill="#8B4513" text-anchor="middle" letter-spacing="5" font-weight="600">
+      FAST FOOD
+    </text>
+  </g>
+</svg>

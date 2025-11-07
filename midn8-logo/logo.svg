@@ -1,0 +1,128 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for bun -->
+    <linearGradient id="bunGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4A460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D2691E;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Gradient for patty -->
+    <linearGradient id="pattyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Shadow filter -->
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="4" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background circle for contrast -->
+  <circle cx="200" cy="300" r="190" fill="#2C1810" opacity="0.1"/>
+
+  <!-- TOP BURGER (Upper part of 8) -->
+  <g id="topBurger" filter="url(#shadow)">
+    <!-- Top bun -->
+    <ellipse cx="200" cy="140" rx="90" ry="35" fill="url(#bunGradient)" stroke="#C8814F" stroke-width="2"/>
+    <!-- Sesame seeds on top bun -->
+    <ellipse cx="180" cy="135" rx="3" ry="4" fill="#F5DEB3"/>
+    <ellipse cx="200" cy="132" rx="3" ry="4" fill="#F5DEB3"/>
+    <ellipse cx="220" cy="136" rx="3" ry="4" fill="#F5DEB3"/>
+    <ellipse cx="165" cy="142" rx="3" ry="4" fill="#F5DEB3"/>
+    <ellipse cx="235" cy="143" rx="3" ry="4" fill="#F5DEB3"/>
+    <ellipse cx="190" cy="145" rx="3" ry="4" fill="#F5DEB3"/>
+    <ellipse cx="210" cy="146" rx="3" ry="4" fill="#F5DEB3"/>
+
+    <!-- Lettuce -->
+    <path d="M 110,165 Q 115,155 125,160 T 145,165 T 165,160 T 185,165 T 205,160 T 225,165 T 245,160 T 265,165 T 285,160 T 290,165 L 285,172 Q 280,167 270,170 T 250,175 T 230,170 T 210,175 T 190,170 T 170,175 T 150,170 T 130,175 T 115,172 Z"
+          fill="#7CB342" opacity="0.9"/>
+
+    <!-- Cheese -->
+    <path d="M 115,175 L 285,175 L 283,185 L 117,185 Z" fill="#FFD700"/>
+    <path d="M 117,185 L 108,195 L 292,195 L 283,185 Z" fill="#FFC700"/>
+
+    <!-- Patty -->
+    <ellipse cx="200" cy="200" rx="95" ry="18" fill="url(#pattyGradient)" stroke="#5C3317" stroke-width="2"/>
+    <!-- Grill marks -->
+    <path d="M 130,195 Q 135,200 140,195" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 160,197 Q 165,202 170,197" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 190,198 Q 195,203 200,198" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 220,197 Q 225,202 230,197" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 250,195 Q 255,200 260,195" stroke="#3E2723" stroke-width="2" fill="none"/>
+
+    <!-- Tomato -->
+    <ellipse cx="200" cy="215" rx="88" ry="12" fill="#E53935" opacity="0.8"/>
+
+    <!-- Bottom bun of top burger -->
+    <ellipse cx="200" cy="230" rx="85" ry="25" fill="url(#bunGradient)" stroke="#C8814F" stroke-width="2"/>
+  </g>
+
+  <!-- MIDDLE SECTION (narrow waist of 8) -->
+  <g id="middleSection">
+    <!-- Connecting bridge -->
+    <rect x="170" y="235" width="60" height="40" fill="#D2691E" opacity="0.6" rx="10"/>
+  </g>
+
+  <!-- BOTTOM BURGER (Lower part of 8) -->
+  <g id="bottomBurger" filter="url(#shadow)">
+    <!-- Top bun of bottom burger -->
+    <ellipse cx="200" cy="290" rx="85" ry="25" fill="url(#bunGradient)" stroke="#C8814F" stroke-width="2"/>
+
+    <!-- Lettuce -->
+    <path d="M 115,305 Q 120,295 130,300 T 150,305 T 170,300 T 190,305 T 210,300 T 230,305 T 250,300 T 270,305 T 285,300 T 285,305 L 280,312 Q 275,307 265,310 T 245,315 T 225,310 T 205,315 T 185,310 T 165,315 T 145,310 T 125,315 T 120,312 Z"
+          fill="#7CB342" opacity="0.9"/>
+
+    <!-- Cheese -->
+    <path d="M 120,315 L 280,315 L 278,325 L 122,325 Z" fill="#FFD700"/>
+    <path d="M 122,325 L 113,335 L 287,335 L 278,325 Z" fill="#FFC700"/>
+
+    <!-- Patty -->
+    <ellipse cx="200" cy="340" rx="95" ry="18" fill="url(#pattyGradient)" stroke="#5C3317" stroke-width="2"/>
+    <!-- Grill marks -->
+    <path d="M 135,335 Q 140,340 145,335" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 165,337 Q 170,342 175,337" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 195,338 Q 200,343 205,338" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 225,337 Q 230,342 235,337" stroke="#3E2723" stroke-width="2" fill="none"/>
+    <path d="M 255,335 Q 260,340 265,335" stroke="#3E2723" stroke-width="2" fill="none"/>
+
+    <!-- Tomato -->
+    <ellipse cx="200" cy="355" rx="88" ry="12" fill="#E53935" opacity="0.8"/>
+
+    <!-- Pickles -->
+    <ellipse cx="180" cy="365" rx="15" ry="8" fill="#8BC34A" opacity="0.9"/>
+    <ellipse cx="220" cy="365" rx="15" ry="8" fill="#8BC34A" opacity="0.9"/>
+
+    <!-- Bottom bun -->
+    <ellipse cx="200" cy="380" rx="90" ry="35" fill="url(#bunGradient)" stroke="#C8814F" stroke-width="2"/>
+  </g>
+
+  <!-- Brand Name -->
+  <g id="brandName">
+    <text x="200" y="480" font-family="Arial, sans-serif" font-size="72" font-weight="bold"
+          fill="#2C1810" text-anchor="middle" letter-spacing="2">
+      MIDN'8
+    </text>
+    <text x="200" y="480" font-family="Arial, sans-serif" font-size="72" font-weight="bold"
+          fill="#F4A460" text-anchor="middle" letter-spacing="2" opacity="0.9">
+      MIDN'8
+    </text>
+
+    <!-- Tagline -->
+    <text x="200" y="520" font-family="Arial, sans-serif" font-size="20"
+          fill="#8B4513" text-anchor="middle" letter-spacing="3">
+      FAST FOOD
+    </text>
+  </g>
+
+  <!-- Outer frame/border -->
+  <rect x="10" y="10" width="380" height="580" fill="none" stroke="#D2691E" stroke-width="3" rx="20" opacity="0.3"/>
+</svg>

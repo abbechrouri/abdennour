@@ -1,0 +1,84 @@
+<svg width="300" height="450" viewBox="0 0 300 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4A460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D2691E;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="pattyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+
+    <filter id="shd">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.25"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- TOP BURGER -->
+  <g filter="url(#shd)">
+    <ellipse cx="150" cy="80" rx="70" ry="28" fill="url(#bunGrad)" stroke="#C8814F" stroke-width="2"/>
+    <ellipse cx="135" cy="76" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="150" cy="74" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="165" cy="77" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="125" cy="82" rx="2.5" ry="3" fill="#F5DEB3"/>
+    <ellipse cx="175" cy="83" rx="2.5" ry="3" fill="#F5DEB3"/>
+
+    <path d="M 80,100 Q 85,92 95,97 T 115,100 T 135,97 T 155,100 T 175,97 T 195,100 T 215,97 T 220,100 L 215,106 Q 210,102 200,105 T 180,108 T 160,105 T 140,108 T 120,105 T 100,108 T 85,106 Z"
+          fill="#7CB342" opacity="0.9"/>
+
+    <path d="M 85,108 L 215,108 L 213,116 L 87,116 Z" fill="#FFD700"/>
+
+    <ellipse cx="150" cy="125" rx="73" ry="14" fill="url(#pattyGrad)" stroke="#5C3317" stroke-width="2"/>
+    <path d="M 100,121 Q 105,125 110,121" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 130,123 Q 135,127 140,123" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 160,123 Q 165,127 170,123" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 190,121 Q 195,125 200,121" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+
+    <ellipse cx="150" cy="138" rx="68" ry="10" fill="#E53935" opacity="0.8"/>
+    <ellipse cx="150" cy="150" rx="66" ry="20" fill="url(#bunGrad)" stroke="#C8814F" stroke-width="2"/>
+  </g>
+
+  <!-- MIDDLE CONNECTION -->
+  <rect x="125" y="155" width="50" height="35" fill="#D2691E" opacity="0.6" rx="8"/>
+
+  <!-- BOTTOM BURGER -->
+  <g filter="url(#shd)">
+    <ellipse cx="150" cy="200" rx="66" ry="20" fill="url(#bunGrad)" stroke="#C8814F" stroke-width="2"/>
+
+    <path d="M 84,213 Q 89,205 99,210 T 119,213 T 139,210 T 159,213 T 179,210 T 199,213 T 216,210 L 211,219 Q 206,215 196,218 T 176,221 T 156,218 T 136,221 T 116,218 T 96,221 T 89,219 Z"
+          fill="#7CB342" opacity="0.9"/>
+
+    <path d="M 89,221 L 211,221 L 209,229 L 91,229 Z" fill="#FFD700"/>
+
+    <ellipse cx="150" cy="238" rx="73" ry="14" fill="url(#pattyGrad)" stroke="#5C3317" stroke-width="2"/>
+    <path d="M 105,234 Q 110,238 115,234" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 135,236 Q 140,240 145,236" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 165,236 Q 170,240 175,236" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+    <path d="M 195,234 Q 200,238 205,234" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+
+    <ellipse cx="150" cy="251" rx="68" ry="10" fill="#E53935" opacity="0.8"/>
+    <ellipse cx="135" cy="260" rx="12" ry="6" fill="#8BC34A" opacity="0.9"/>
+    <ellipse cx="165" cy="260" rx="12" ry="6" fill="#8BC34A" opacity="0.9"/>
+
+    <ellipse cx="150" cy="275" rx="70" ry="28" fill="url(#bunGrad)" stroke="#C8814F" stroke-width="2"/>
+  </g>
+
+  <!-- Brand Name -->
+  <text x="150" y="350" font-family="Arial, sans-serif" font-size="56" font-weight="bold"
+        fill="#2C1810" text-anchor="middle" letter-spacing="1">
+    MIDN'8
+  </text>
+  <text x="150" y="350" font-family="Arial, sans-serif" font-size="56" font-weight="bold"
+        fill="#F4A460" text-anchor="middle" letter-spacing="1" opacity="0.85">
+    MIDN'8
+  </text>
+</svg>

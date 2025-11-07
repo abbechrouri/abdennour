@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDN'8 Logo Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .logo-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .logo-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .logo-card h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2C1810;
+            font-size: 1.5em;
+        }
+
+        .logo-display {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px;
+        }
+
+        .logo-display img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .bg-white { background: white; }
+        .bg-dark { background: #2C1810; }
+        .bg-light { background: #F5F5F5; }
+        .bg-gradient { background: linear-gradient(135deg, #FFE5B4 0%, #FFD700 100%); }
+
+        .info-section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            margin-top: 30px;
+        }
+
+        .info-section h2 {
+            color: #2C1810;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        .info-section p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .color-palette {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .color-swatch {
+            flex: 1;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .color-box {
+            height: 80px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .color-label {
+            font-size: 0.9em;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .download-section {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #F4A460;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            box-shadow: 0 5px 20px rgba(244, 164, 96, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background: #D2691E;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(244, 164, 96, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .logo-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>MIDN'8 Logo Design</h1>
+
+        <div class="logo-grid">
+            <div class="logo-card bg-white">
+                <h2>White Background</h2>
+                <div class="logo-display">
+                    <img src="logo.svg" alt="MIDN'8 Logo">
+                </div>
+            </div>
+
+            <div class="logo-card bg-dark">
+                <h2 style="color: white;">Dark Background</h2>
+                <div class="logo-display">
+                    <img src="logo.svg" alt="MIDN'8 Logo">
+                </div>
+            </div>
+
+            <div class="logo-card bg-light">
+                <h2>Light Gray Background</h2>
+                <div class="logo-display">
+                    <img src="logo.svg" alt="MIDN'8 Logo">
+                </div>
+            </div>
+
+            <div class="logo-card bg-gradient">
+                <h2>Gradient Background</h2>
+                <div class="logo-display">
+                    <img src="logo.svg" alt="MIDN'8 Logo">
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>Design Concept</h2>
+            <p>
+                The MIDN'8 logo features a creative representation of the number "8" formed by two stacked burgers.
+                Each burger includes detailed layers: sesame seed buns, fresh lettuce, melted cheese, juicy patties,
+                and ripe tomatoes.
+            </p>
+            <p>
+                The design perfectly captures the essence of a fast food brand that operates late into the night
+                ("midnight"), with the number 8 cleverly integrated into both the brand name and the visual identity.
+            </p>
+            <p>
+                The two burgers create the iconic figure-8 shape, with the top burger forming the upper loop and
+                the bottom burger forming the lower loop, connected by a subtle bridge element.
+            </p>
+
+            <h2 style="margin-top: 30px;">Color Palette</h2>
+            <div class="color-palette">
+                <div class="color-swatch">
+                    <div class="color-box" style="background: linear-gradient(180deg, #F4A460 0%, #D2691E 100%);"></div>
+                    <div class="color-label">Bun<br>#F4A460</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: linear-gradient(180deg, #8B4513 0%, #654321 100%);"></div>
+                    <div class="color-label">Patty<br>#8B4513</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #FFD700;"></div>
+                    <div class="color-label">Cheese<br>#FFD700</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #7CB342;"></div>
+                    <div class="color-label">Lettuce<br>#7CB342</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #E53935;"></div>
+                    <div class="color-label">Tomato<br>#E53935</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #2C1810;"></div>
+                    <div class="color-label">Text<br>#2C1810</div>
+                </div>
+            </div>
+
+            <div class="download-section">
+                <a href="logo.svg" download="midn8-logo.svg" class="download-btn">Download Logo (SVG)</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
