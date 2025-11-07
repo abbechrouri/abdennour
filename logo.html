@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDN'8 Logo - Fast Food Brand</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial Black', Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .logo-wrapper {
+            background: white;
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .text-part {
+            font-size: 72px;
+            font-weight: 900;
+            color: #d32f2f;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .eight-burger {
+            position: relative;
+            width: 90px;
+            height: 140px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 0;
+        }
+
+        .burger-circle {
+            position: relative;
+            width: 90px;
+            height: 65px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: transparent;
+            border-radius: 50%;
+        }
+
+        /* Top bun */
+        .bun-top {
+            width: 85px;
+            height: 22px;
+            background: linear-gradient(180deg, #f4a460 0%, #e09850 100%);
+            border-radius: 42.5px 42.5px 0 0;
+            position: relative;
+            box-shadow: 
+                inset 0 -2px 4px rgba(0, 0, 0, 0.15),
+                0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 4;
+        }
+
+        .bun-top::before {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 6px;
+            background: #e8b87e;
+            border-radius: 50%;
+            box-shadow: 
+                -18px 0 0 0 #e8b87e,
+                18px 0 0 0 #e8b87e,
+                -10px 3px 0 -1px #e8b87e,
+                10px 3px 0 -1px #e8b87e,
+                -25px 2px 0 -1px #e8b87e,
+                25px 2px 0 -1px #e8b87e;
+        }
+
+        /* Lettuce */
+        .lettuce {
+            width: 88px;
+            height: 6px;
+            background: #7cb342;
+            margin: 0;
+            z-index: 3;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Cheese */
+        .cheese {
+            width: 90px;
+            height: 7px;
+            background: linear-gradient(180deg, #ffd700 0%, #ffb300 100%);
+            clip-path: polygon(3% 0%, 97% 0%, 100% 100%, 0% 100%);
+            margin: 0;
+            z-index: 2;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Patty */
+        .patty {
+            width: 86px;
+            height: 14px;
+            background: linear-gradient(180deg, #6b4423 0%, #4a2f1a 100%);
+            border-radius: 2px;
+            box-shadow: 
+                inset 0 2px 3px rgba(0, 0, 0, 0.4),
+                0 2px 3px rgba(0, 0, 0, 0.2);
+            margin: 0;
+            z-index: 1;
+            position: relative;
+        }
+
+        .patty::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 20%;
+            width: 8px;
+            height: 3px;
+            background: rgba(139, 69, 19, 0.6);
+            border-radius: 50%;
+            box-shadow: 
+                15px 0 0 rgba(139, 69, 19, 0.6),
+                30px 2px 0 rgba(139, 69, 19, 0.6),
+                8px -2px 0 rgba(139, 69, 19, 0.6);
+        }
+
+        /* Bottom bun */
+        .bun-bottom {
+            width: 85px;
+            height: 16px;
+            background: linear-gradient(180deg, #d4915e 0%, #c67d45 100%);
+            border-radius: 0 0 42.5px 42.5px;
+            box-shadow: 
+                inset 0 2px 4px rgba(0, 0, 0, 0.15),
+                0 -1px 3px rgba(0, 0, 0, 0.1);
+            z-index: 0;
+        }
+
+        /* Connector between two burger circles */
+        .connector {
+            width: 35px;
+            height: 8px;
+            background: linear-gradient(90deg, #d32f2f 0%, #b71c1c 50%, #d32f2f 100%);
+            margin: 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 5;
+        }
+
+        .controls {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .download-btn {
+            background: #d32f2f;
+            color: white;
+        }
+
+        .download-btn:hover {
+            background: #b71c1c;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(211, 47, 47, 0.4);
+        }
+
+        .variant-btn {
+            background: #fff;
+            color: #333;
+            border: 2px solid #ddd;
+        }
+
+        .variant-btn:hover {
+            border-color: #d32f2f;
+            color: #d32f2f;
+        }
+
+        .info {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* Alternative vertical layout */
+        .logo.vertical {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .logo.vertical .text-part {
+            font-size: 48px;
+        }
+
+        /* Dark version */
+        .logo-wrapper.dark {
+            background: #1a1a1a;
+        }
+
+        .logo-wrapper.dark .text-part {
+            color: #ff5252;
+        }
+
+        .logo-wrapper.dark .connector {
+            background: #ff5252;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-wrapper" id="logoWrapper">
+            <div class="logo" id="logo">
+                <span class="text-part">MIDN'</span>
+                <div class="eight-burger">
+                    <!-- Top burger circle -->
+                    <div class="burger-circle">
+                        <div class="bun-top"></div>
+                        <div class="lettuce"></div>
+                        <div class="cheese"></div>
+                        <div class="patty"></div>
+                        <div class="bun-bottom"></div>
+                    </div>
+                    
+                    <!-- Connector -->
+                    <div class="connector"></div>
+                    
+                    <!-- Bottom burger circle -->
+                    <div class="burger-circle">
+                        <div class="bun-top"></div>
+                        <div class="lettuce"></div>
+                        <div class="cheese"></div>
+                        <div class="patty"></div>
+                        <div class="bun-bottom"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="download-btn" onclick="downloadLogo()">Download Logo (PNG)</button>
+            <button class="variant-btn" onclick="toggleLayout()">Toggle Layout</button>
+            <button class="variant-btn" onclick="toggleTheme()">Toggle Theme</button>
+        </div>
+
+        <div class="info">
+            <p>MIDN'8 - Fast Food Brand Logo</p>
+            <p>The "8" is creatively formed by two burger shapes</p>
+        </div>
+    </div>
+
+    <script>
+        let isVertical = false;
+        let isDark = false;
+
+        function toggleLayout() {
+            isVertical = !isVertical;
+            const logo = document.getElementById('logo');
+            if (isVertical) {
+                logo.classList.add('vertical');
+            } else {
+                logo.classList.remove('vertical');
+            }
+        }
+
+        function toggleTheme() {
+            isDark = !isDark;
+            const wrapper = document.getElementById('logoWrapper');
+            if (isDark) {
+                wrapper.classList.add('dark');
+            } else {
+                wrapper.classList.remove('dark');
+            }
+        }
+
+        async function downloadLogo() {
+            // Create a canvas to render the logo
+            const logoWrapper = document.getElementById('logoWrapper');
+            
+            // Use html2canvas library for better rendering
+            // For now, we'll provide instructions
+            alert('To download:\n1. Right-click on the logo\n2. Select "Save image as..."\n\nOr use browser screenshot tools for best quality.\n\nFor production use, consider exporting as SVG or using a design tool.');
+        }
+
+        // Add some animation on load
+        window.addEventListener('load', () => {
+            const logo = document.querySelector('.logo');
+            logo.style.opacity = '0';
+            logo.style.transform = 'scale(0.9)';
+            logo.style.transition = 'all 0.5s ease';
+            
+            setTimeout(() => {
+                logo.style.opacity = '1';
+                logo.style.transform = 'scale(1)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
