@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="midnight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05070f" />
+      <stop offset="100%" stop-color="#111c39" />
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#32f6ff" stop-opacity="0.45" />
+      <stop offset="0.7" stop-color="#32f6ff" stop-opacity="0.05" />
+      <stop offset="1" stop-color="#32f6ff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="eightStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#42f1ff" />
+      <stop offset="50%" stop-color="#3a8aff" />
+      <stop offset="100%" stop-color="#b444ff" />
+    </linearGradient>
+    <linearGradient id="bunTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd27a" />
+      <stop offset="100%" stop-color="#f09a2a" />
+    </linearGradient>
+    <linearGradient id="bunBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3a645" />
+      <stop offset="100%" stop-color="#d07212" />
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feFlood flood-color="#39dfff" flood-opacity="0.38" />
+      <feComposite in2="blur" operator="in" />
+      <feBlend in2="SourceGraphic" mode="screen" />
+    </filter>
+    <clipPath id="topLoop">
+      <circle cx="256" cy="170" r="108" />
+    </clipPath>
+    <clipPath id="bottomLoop">
+      <circle cx="256" cy="340" r="108" />
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#midnight)" />
+  <circle cx="256" cy="170" r="160" fill="url(#halo)" opacity="0.35" />
+  <circle cx="256" cy="340" r="160" fill="url(#halo)" opacity="0.3" />
+
+  <g filter="url(#glow)">
+    <path d="M256 60c-88 0-154 56-154 132 0 58 37 110 92 130-55 20-92 72-92 130 0 76 66 132 154 132s154-56 154-132c0-58-37-110-92-130 55-20 92-72 92-130 0-76-66-132-154-132Z" fill="none" stroke="url(#eightStroke)" stroke-width="36" stroke-linecap="round" />
+  </g>
+
+  <g clip-path="url(#topLoop)">
+    <g transform="translate(134 64)">
+      <path d="M56 136c0-48 64-136 122-136s122 88 122 136v22H56Z" fill="url(#bunTop)" />
+      <g fill="#ffe8b0" opacity="0.85">
+        <ellipse cx="142" cy="52" rx="12" ry="7" />
+        <ellipse cx="186" cy="40" rx="10" ry="6" />
+        <ellipse cx="212" cy="64" rx="8" ry="5" />
+        <ellipse cx="110" cy="68" rx="9" ry="5" />
+        <ellipse cx="168" cy="74" rx="7" ry="4" />
+      </g>
+      <path d="M42 166c12 16 36 26 58 26s36-12 60-12 38 12 62 12 40-12 64-12 44 10 56 26v30H42Z" fill="#ffda3e" />
+      <path d="M30 208c14 18 40 28 66 28s40-12 66-12 44 12 70 12 44-12 70-12 50 10 64 28v28H30Z" fill="#2fd080" />
+      <path d="M16 246c12 14 38 26 66 26s46-12 74-12 46 12 74 12 50-12 78-12 50 12 62 26v20H16Z" fill="#ff6464" opacity="0.9" />
+      <path d="M2 278h336v30c0 20-16 36-36 36H38c-20 0-36-16-36-36Z" fill="#5b2d1c" />
+      <path d="M18 318c10 18 30 32 52 32h220c22 0 42-14 52-32v48H18Z" fill="url(#bunBottom)" />
+    </g>
+  </g>
+
+  <g clip-path="url(#bottomLoop)">
+    <g transform="translate(138 238)">
+      <path d="M48 102c0-38 60-110 118-110s118 72 118 110v18H48Z" fill="url(#bunTop)" />
+      <g fill="#ffe3a5" opacity="0.75">
+        <ellipse cx="120" cy="36" rx="10" ry="6" />
+        <ellipse cx="156" cy="30" rx="9" ry="5" />
+        <ellipse cx="196" cy="48" rx="8" ry="4" />
+        <ellipse cx="222" cy="64" rx="6" ry="3" />
+        <ellipse cx="92" cy="52" rx="7" ry="4" />
+      </g>
+      <path d="M36 132c12 14 34 22 54 22s34-10 56-10 36 10 58 10 38-10 60-10 40 8 52 22v24H36Z" fill="#ffbe3a" />
+      <path d="M26 162c10 14 32 22 52 22s34-10 56-10 38 10 60 10 40-10 62-10 42 8 52 22v18H26Z" fill="#28c786" />
+      <path d="M14 186c10 12 34 22 56 22s40-10 64-10 40 10 64 10 44-10 68-10 46 8 56 22v18H14Z" fill="#7c3f2b" opacity="0.85" />
+      <path d="M2 206h316v24c0 18-14 32-32 32H34c-18 0-32-14-32-32Z" fill="#522514" />
+      <path d="M20 236c10 16 28 28 46 28h220c18 0 36-12 46-28v44H20Z" fill="url(#bunBottom)" />
+    </g>
+  </g>
+
+  <g fill="#f7f8ff" opacity="0.8">
+    <circle cx="356" cy="82" r="4" />
+    <circle cx="142" cy="112" r="3" />
+    <circle cx="122" cy="404" r="4" />
+    <circle cx="380" cy="420" r="5" />
+    <circle cx="390" cy="300" r="3" />
+  </g>
+
+  <text x="256" y="470" fill="#f5f7ff" font-family="'Montserrat','Poppins','Segoe UI',sans-serif" font-size="68" font-weight="700" text-anchor="middle" letter-spacing="8">
+    MIDN'
+    <tspan fill="#4ef2ff">8</tspan>
+  </text>
+  <text x="256" y="506" fill="#7b89c1" font-family="'Montserrat','Poppins','Segoe UI',sans-serif" font-size="22" text-anchor="middle" letter-spacing="12">
+    FAST  BITES  AFTER  DARK
+  </text>
+</svg>
